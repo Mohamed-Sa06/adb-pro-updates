@@ -1,6 +1,6 @@
 {
   "latestVersion": "1.1.0",
-  "downloadUrl": "https://github.com/YOUR_USERNAME/adb-pro-updates/releases/download/v1.1.0/AdbPro_v1.1.0.zip",
+  "downloadUrl": "https://github.com/Mohamed-Sa06/adb-pro-updates/releases/download/v1.1.0/AdbPro_v1.1.0.zip",
   "mandatory": false,
   "sha256": "",
   "releaseNotes": "- إضافة قسم Fastboot Manager\n- تحسين سرعة سحب أيقونات التطبيقات\n- دعم كامل حتى Android 17"
