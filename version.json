@@ -2,6 +2,6 @@
   "latestVersion": "1.1.0",
   "downloadUrl": "https://download850.mediafire.com/gy2k11z42iwgIKAHkricI3FU2ow0kjSTYmPbwRm3LMcG4VZOOs832T7r2PvEQmnXJu33Fe1jw2iv7Per73yIfX2aAj5To6FZomd8U-7Kpb0QmmMaiCt1LWwxY416d09EclVbM_bHAMYOjEQ7gd2kHFubMLJIphrQV1jdKQcv/dqvaobkybbr269b/net8.0-windows.zip",
   "mandatory": false,
-  "sha256": "1142cdc03a4c91f41975ea408a100a9e0657edc0ff2f7a600ca72c75ce0c8723",
+  "sha256": "",
   "releaseNotes": "- دعم كامل للغة العربية مع التبديل الفوري بين العربية والإنجليزية\n- إضافة شاشة بداية (Splash Screen) بهوية Adb Pro\n- تسريع سحب الأيقونات والأسماء الحقيقية للتطبيقات\n- دعم كامل حتى Android 17 (API 37)\n- إضافة نافذة Popup لعرض شاشة الهاتف مع التبديل الفوري دون إيقاف البث\n- تحسينات عامة في الأداء والخصوصية"
 }
