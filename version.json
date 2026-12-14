@@ -2,6 +2,6 @@
   "latestVersion": "1.1.0",
   "downloadUrl": "https://github.com/Mohamed-Sa06/adb-pro-updates/releases/download/v1.1.0/AdbPro_v1.1.0.zip",
   "mandatory": false,
-  "sha256": "",
-  "releaseNotes": "..."
+  "sha256": "ec875517a8d0bd746c3ed3106d5762dec2741cd6b922b41349263a8e721bf520",
+  "releaseNotes": "- دعم كامل للغة العربية مع التبديل الفوري بين العربية والإنجليزية\n- إضافة شاشة بداية (Splash Screen) بهوية Adb Pro\n- تسريع سحب الأيقونات والأسماء الحقيقية للتطبيقات\n- دعم كامل حتى Android 17 (API 37)\n- إضافة نافذة Popup لعرض شاشة الهاتف مع التبديل الفوري دون إيقاف البث\n- تحسينات عامة في الأداء والخصوصية"
 }
